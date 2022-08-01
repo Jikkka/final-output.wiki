@@ -1,6 +1,6 @@
-#  Welcome to the final-output wiki!
+#   Final-Output
 
-## welcome to my PayPal
+## Welcome to  PayPal 
 
 Table of Contents
 1. Brief Description of Paypal Company
